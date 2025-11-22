@@ -1,0 +1,49 @@
+body {
+  scroll-behavior: smooth;
+  background: radial-gradient(circle at top, #0b0c10, #1f2833);
+  color: #c5c6c7;
+  font-family: 'Arial', sans-serif;
+}
+
+.hero {
+  height: 100vh;
+  background: url('https://images.unsplash.com/photo-1446776811953-b23d57bd21aa') no-repeat center center/cover;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.botao1 {
+  background-color: #45a29e;
+  border-radius: 5px;
+  color: #fff;
+  padding: 10px 20px;
+  text-decoration: none;
+}
+
+.botao1:hover {
+  background-color: #66fcf1;
+  color: #0b0c10;
+}
+
+.card {
+  border-radius: 10px;
+  background-color: #1f2833;
+  color: #c5c6c7;
+}
+#integrantes img {
+  border: 3px solid #66fcf1;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+#integrantes img:hover {
+  transform: scale(1.05);
+}
+footer {
+  background-color: #0b0c10;
+  color
+}
